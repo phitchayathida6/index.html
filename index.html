@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title> My friends</title>
+<link rel="icon" type="image/png" href="https://uploads.onecompiler.io/44sr2es2w/1783224362293/kkk.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+header {
+  background-color:Gray;
+  padding: 30px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+
+section {
+  display: flex;
+}
+
+
+nav {
+  flex: 1;
+  background: 		Silver ;
+  padding: 20px;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+nav li {
+  margin-bottom: 10px;
+}
+
+nav a {
+  color:Black ;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+article {
+  flex: 3;
+  background-color: Gainsboro ;
+  padding: 20px;
+}
+
+
+footer {
+  background-color: Gray;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+
+@media (max-width:600px) {
+  section {
+    flex-direction: column;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h2>
+<span style='font-size:60px;'>&#129442;</span>
+  My friends 
+<span style='font-size:60px;'>&#129442;</span>  
+  </h2>
+</header>
+
+<section>
+
+<nav>
+  <ul>
+    <li><a href="#" onclick="IamName(); return false;">พิชญธิดา แฮนหลุน</a></li>
+    <li><a href="#" onclick="Myfriend1(); return false;">เพชรมณี คำชมพู</a></li>
+    <li><a href="#" onclick="Myfriend2(); return false;">นภัสสร ปาสิทธา</a></li>
+    <li><a href="#" onclick="Myfriend3(); return false;">กัญญรัตน์ คำปุ้ม</a></li>
+  </ul>
+</nav>
+
+<article>
+    <h1 id="title">ฉัน ชื่อ ดอกเหมย<span style='font-size:50px;'>&#129444;</span></h1>
+
+   <img id="friendImage"
+         src="https://uploads.onecompiler.io/44sr2es2w/1783224337340/uuuuu.jpg"
+         alt="Friend"
+         width="300"
+         height="400">
+
+    <p id="text1">
+        ระวังคำพูดหน่อย เดี๋ยวได้ร้องไห้ทีหลัง
+    </p>
+
+
+ <aside>
+            
+    
+
+    </aside>
+</article>
+
+</section>
+
+<footer>
+<p style="font-size:30px">
+    &#128062;
+   &#129448;
+    &#129437;</p>
+</footer>
+
+<script>
+
+function IamName() {
+
+document.getElementById("title").innerHTML = "ฉัน ชื่อ ดอกเหมย<span style='font-size:50px;'>&#127800;</span>";
+
+document.getElementById("friendImage").src =
+"https://uploads.onecompiler.io/44sr2es2w/1783224346059/meee.jpg";
+
+document.getElementById("friendImage").width = 300;
+document.getElementById("friendImage").height = 400;
+
+document.getElementById("text1").innerHTML =
+"ระวังคำพูดหน่อย เดี๋ยวได้ร้องไห้ทีหลัง";
+
+
+
+}
+    
+function Myfriend1() {
+
+document.getElementById("title").innerHTML = "มีเพื่อนชื่อ เลดี้ <span style='font-size:50px;'>&#9748;</span>";
+
+document.getElementById("friendImage").width = 300;
+document.getElementById("friendImage").height = 400;
+
+document.getElementById("friendImage").src =
+"https://uploads.onecompiler.io/44sr2es2w/1783224332302/xxxx.jpg";
+
+document.getElementById("text1").innerHTML =
+"โสดไม่ใช่ปัญหา เงินหมดต่างหากที่น่ากลัว";
+
+
+}
+
+function Myfriend2() {
+
+document.getElementById("title").innerHTML = "ชื่อ ใบหม่อน<span style='font-size:50px;'>&#127775;</span>";
+
+document.getElementById("friendImage").src =
+"https://uploads.onecompiler.io/44sr2es2w/1783224352367/lllll.jpg";
+
+document.getElementById("friendImage").width = 300;
+document.getElementById("friendImage").height = 400;
+
+document.getElementById("text1").innerHTML =
+"โสดไม่ใช่เรื่องแย่ แต่ไม่มีเงินนี่เรื่องใหญ่";
+
+
+}
+
+function Myfriend3() {
+
+document.getElementById("title").innerHTML = "และ ชื่อ ฟ้า<span style='font-size:50px;'>&#127780;</span>";
+
+document.getElementById("friendImage").src =
+"https://uploads.onecompiler.io/44sr2es2w/1783224369681/haaaahaaa.jpg";
+
+document.getElementById("friendImage").width = 300;
+document.getElementById("friendImage").height = 400;
+
+document.getElementById("text1").innerHTML = 
+"อย่ามองว่าเราเงียบ เพราะตอนเราเอาคืนไม่พูดนะ!";
+
+
+}
+</script>
+
+</body>
+</html>
